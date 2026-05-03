@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gym Space | Αρχική</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="top-menu" aria-label="Μενού">
+    <button class="hamburger-button" id="hamburgerButton" type="button" aria-label="Άνοιγμα μενού" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div class="menu-panel" id="menuPanel">
+      <div class="menu-item has-submenu">
+        <button class="contact-button" id="contactButton" type="button">Επικοινωνίες</button>
+        <div class="submenu-panel contact-panel" id="phoneLink">
+          <div class="contact-row">
+            <span>Τηλέφωνο</span>
+            <a class="phone-link" href="tel:2242068001">2242068001</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item has-submenu">
+        <button class="social-button" id="socialButton" type="button">Μέσα κοινωνικής δικτύωσης</button>
+        <div class="submenu-panel" id="socialPanel">
+          <a class="instagram-link" href="https://www.instagram.com/health_and_fitness_studio1998/" target="_blank" rel="noopener" aria-label="Instagram">
+            <img src="assets/social/instagram.png" alt="Instagram">
+          </a>
+        </div>
+      </div>
+
+      <div class="menu-item has-submenu">
+        <button class="hours-button" id="hoursButton" type="button">Ωράρια</button>
+        <div class="submenu-panel hours-panel" id="hoursPanel">
+          <div class="hours-row">
+            <span>Δευτέρα</span>
+            <strong>9:30 π.μ.–10:00 μ.μ.</strong>
+          </div>
+          <div class="hours-row">
+            <span>Τρίτη</span>
+            <strong>9:30 π.μ.–10:00 μ.μ.</strong>
+          </div>
+          <div class="hours-row">
+            <span>Τετάρτη</span>
+            <strong>9:30 π.μ.–10:00 μ.μ.</strong>
+          </div>
+          <div class="hours-row">
+            <span>Πέμπτη</span>
+            <strong>9:30 π.μ.–10:00 μ.μ.</strong>
+          </div>
+          <div class="hours-row">
+            <span>Παρασκευή</span>
+            <strong>9:30 π.μ.–10:00 μ.μ.</strong>
+          </div>
+          <div class="hours-row">
+            <span>Σάββατο</span>
+            <strong>10:00 π.μ.–8:00 μ.μ.</strong>
+          </div>
+          <div class="hours-row">
+            <span>Κυριακή</span>
+            <strong>Κλειστά</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-item">
+        <a class="menu-link" href="announcements.html">Ανακοινώσεις</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="hero">
+    <section class="content">
+      <span class="eyebrow">Gym Experience</span>
+      <h1>Ο χωρος που σου δινει κινητρο να ξεκινησεις</h1>
+      <p>
+        Μια δυναμικη αρχικη σελιδα για το γυμναστηριο σου, με φωτογραφιες που
+        φορτωνονται απο τον φακελο του χωρου και προβαλλονται αυτοματα στο
+        ιδιο εντυπωσιακο slideshow.
+      </p>
+
+      <div class="stats">
+        <div class="stat">
+          <strong>Auto</strong>
+          Φορτωση απο φακελο
+        </div>
+        <div class="stat">
+          <strong>Modern</strong>
+          Προβολη εξοπλισμου
+        </div>
+        <div class="stat">
+          <strong>Live</strong>
+          Αυτοματο slideshow
+        </div>
+      </div>
+    </section>
+
+    <section class="slider-shell" aria-label="Φωτογραφιες γυμναστηριου">
+      <div class="slides" id="slides"></div>
+      <div class="overlay"></div>
+
+      <div class="slider-caption">
+        <div class="dots" id="dots" aria-label="Επιλογη φωτογραφιας"></div>
+      </div>
+    </section>
+  </main>
+
+  <section class="about-section">
+    <div class="about-content">
+      <span class="about-eyebrow">Σχετικά με εμάς</span>
+      <h2>Health and Fitness Studio</h2>
+      <p>
+        Ένα σύγχρονο και πλήρως εξοπλισμένο γυμναστήριο που προσφέρει ιδανικές συνθήκες για κάθε είδος προπόνησης.
+        Το γυμναστήριο καλύπτει 400 τ.μ. και διαθέτει παροχές όπως σάουνα, ντους, WC και σολάριουμ, προσφέροντας
+        στιγμές χαλάρωσης και ευεξίας μετά την άσκηση. Ο χώρος είναι προσεγμένος, με επαγγελματική καθοδήγηση,
+        αποτελώντας το ιδανικό περιβάλλον για να βελτιώσεις τη φυσική σου κατάσταση και να πετύχεις τους προσωπικούς
+        σου στόχους.
+      </p>
+    </div>
+  </section>
+
+  <section class="offers-section">
+    <div class="offers-content">
+      <span class="offers-eyebrow">Προσφορές</span>
+      <h2>Συνδρομητικές προσφορές</h2>
+
+      <div class="offers-grid">
+        <article class="offer-card">
+          <img src="assets/offers/1-month.jpg" alt="Συνδρομή 1 μήνας">
+        </article>
+        <article class="offer-card">
+          <img src="assets/offers/3-months.jpg" alt="Συνδρομή 3 μήνες">
+        </article>
+        <article class="offer-card">
+          <img src="assets/offers/6-months.jpg" alt="Συνδρομή 6 μήνες">
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="location-section">
+    <div class="location-content">
+      <span class="location-eyebrow">Τοποθεσία</span>
+      <h2>Βρείτε μας στον χάρτη</h2>
+      <p>Health and Fitness Studio, Ζηπάρι Κω, 85300</p>
+
+      <div class="map-shell">
+        <iframe
+          title="Τοποθεσία Health and Fitness Studio"
+          src="https://www.google.com/maps?q=Health%20and%20Fitness%20Studio%20Zipari%20Kos%2085300&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <a class="directions-link" href="https://www.google.com/maps/search/?api=1&query=Health%20and%20Fitness%20Studio%20Zipari%20Kos%2085300" target="_blank" rel="noopener">
+        Οδηγίες στο Google Maps
+      </a>
+    </div>
+  </section>
+
+  <script>
+    const IMAGE_FILES = [
+      "assets/space/photo-01.jpg",
+      "assets/space/photo-02.jpg",
+      "assets/space/photo-03.jpg",
+      "assets/space/photo-04.jpg",
+      "assets/space/photo-05.jpg",
+      "assets/space/photo-06.jpg",
+      "assets/space/photo-07.jpg",
+      "assets/space/photo-08.jpg",
+      "assets/space/photo-09.jpg",
+      "assets/space/photo-10.jpg",
+      "assets/space/photo-11.jpg",
+      "assets/space/photo-12.jpg",
+      "assets/space/photo-13.jpg",
+      "assets/space/photo-14.jpg",
+      "assets/space/photo-15.jpg",
+      "assets/space/photo-16.jpg",
+      "assets/space/photo-17.jpg",
+      "assets/space/photo-18.jpg",
+      "assets/space/photo-19.jpg",
+      "assets/space/photo-20.jpg",
+      "assets/space/photo-21.jpg",
+      "assets/space/photo-22.jpg",
+      "assets/space/photo-23.jpg",
+      "assets/space/photo-24.jpg",
+      "assets/space/photo-25.jpg",
+      "assets/space/photo-26.jpg",
+      "assets/space/photo-27.jpg"
+    ];
+
+    const slidesContainer = document.getElementById("slides");
+    const dotsContainer = document.getElementById("dots");
+    const hamburgerButton = document.getElementById("hamburgerButton");
+    const menuPanel = document.getElementById("menuPanel");
+    const contactButton = document.getElementById("contactButton");
+    const phoneLink = document.getElementById("phoneLink");
+    const socialButton = document.getElementById("socialButton");
+    const socialPanel = document.getElementById("socialPanel");
+    const hoursButton = document.getElementById("hoursButton");
+    const hoursPanel = document.getElementById("hoursPanel");
+    let slides = [];
+    let dots = [];
+    let currentSlide = 0;
+    let autoplayId = null;
+
+    hamburgerButton.addEventListener("click", () => {
+      const isOpen = menuPanel.classList.toggle("open");
+      hamburgerButton.setAttribute("aria-expanded", String(isOpen));
+      hamburgerButton.setAttribute("aria-label", isOpen ? "Κλείσιμο μενού" : "Άνοιγμα μενού");
+
+      if (!isOpen) {
+        phoneLink.classList.remove("visible");
+        contactButton.classList.remove("active");
+        socialPanel.classList.remove("visible");
+        socialButton.classList.remove("active");
+        hoursPanel.classList.remove("visible");
+        hoursButton.classList.remove("active");
+      }
+    });
+
+    contactButton.addEventListener("click", () => {
+      const isVisible = phoneLink.classList.toggle("visible");
+      contactButton.classList.toggle("active", isVisible);
+      socialPanel.classList.remove("visible");
+      socialButton.classList.remove("active");
+      hoursPanel.classList.remove("visible");
+      hoursButton.classList.remove("active");
+    });
+
+    socialButton.addEventListener("click", () => {
+      const isVisible = socialPanel.classList.toggle("visible");
+      socialButton.classList.toggle("active", isVisible);
+      phoneLink.classList.remove("visible");
+      contactButton.classList.remove("active");
+      hoursPanel.classList.remove("visible");
+      hoursButton.classList.remove("active");
+    });
+
+    hoursButton.addEventListener("click", () => {
+      const isVisible = hoursPanel.classList.toggle("visible");
+      hoursButton.classList.toggle("active", isVisible);
+      phoneLink.classList.remove("visible");
+      contactButton.classList.remove("active");
+      socialPanel.classList.remove("visible");
+      socialButton.classList.remove("active");
+    });
+
+    function normalizePath(path) {
+      return encodeURI(path.replace(/\\/g, "/"));
+    }
+
+    function buildSlider(imagePaths) {
+      slidesContainer.innerHTML = "";
+      dotsContainer.innerHTML = "";
+
+      imagePaths.forEach((path, index) => {
+        const slide = document.createElement("div");
+        slide.className = index === 0 ? "slide active" : "slide";
+
+        const image = document.createElement("img");
+        image.src = normalizePath(path);
+        image.alt = `Χωρος γυμναστηριου ${index + 1}`;
+        slide.appendChild(image);
+        slidesContainer.appendChild(slide);
+
+        const dot = document.createElement("button");
+        dot.className = index === 0 ? "dot active" : "dot";
+        dot.type = "button";
+        dot.setAttribute("aria-label", `Φωτογραφια ${index + 1}`);
+        dot.addEventListener("click", () => showSlide(index));
+        dotsContainer.appendChild(dot);
+      });
+
+      slides = Array.from(document.querySelectorAll(".slide"));
+      dots = Array.from(document.querySelectorAll(".dot"));
+      currentSlide = 0;
+
+      if (autoplayId) {
+        clearInterval(autoplayId);
+      }
+
+      if (slides.length > 1) {
+        autoplayId = setInterval(nextSlide, 3500);
+      }
+    }
+
+    function showSlide(index) {
+      if (!slides.length) {
+        return;
+      }
+
+      slides[currentSlide].classList.remove("active");
+      dots[currentSlide].classList.remove("active");
+      currentSlide = index;
+      slides[currentSlide].classList.add("active");
+      dots[currentSlide].classList.add("active");
+    }
+
+    function nextSlide() {
+      const nextIndex = (currentSlide + 1) % slides.length;
+      showSlide(nextIndex);
+    }
+
+    function showEmptyState() {
+      slidesContainer.innerHTML = '<div class="empty-state">Δεν βρεθηκαν JPG φωτογραφιες στον φακελο.</div>';
+      dotsContainer.innerHTML = "";
+    }
+
+    function initSlider() {
+      const imagePaths = IMAGE_FILES.slice();
+
+      if (!imagePaths.length) {
+        showEmptyState();
+        return;
+      }
+
+      buildSlider(imagePaths);
+    }
+
+    initSlider();
+  </script>
+</body>
+</html>
